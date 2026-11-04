@@ -33,3 +33,7 @@ python3 rerank_chunk_bench.py --selftest
 python3 cbr_skill_bench.py --selftest
 ```
 Related: https://github.com/gamai-io/crossnode-bench (DOI 10.5281/zenodo.23933835). Apache-2.0.
+## Tests
+```bash
+make test
+```
