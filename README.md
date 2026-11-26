@@ -1,3 +1,8 @@
+> **Archived (2026-11-26).** Kept for reference. The cache/CBR/skill-router work moved to
+> [gamai-io/gama-offline](https://github.com/gamai-io/gama-offline) and the deterministic
+> normalization to [gamai-io/dsc](https://github.com/gamai-io/dsc). The numbers below are from
+> 2026-11-04 and were not re-measured.
+
 # gama-retrieval
 
 <p align="center"><img src="assets/logo.svg" width="96" alt="GAMA logo"></p>
